@@ -1,0 +1,12 @@
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\bin\Debug\net10.0\RateScope.Core.deps.json
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\bin\Debug\net10.0\RateScope.Core.dll
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\bin\Debug\net10.0\RateScope.Core.pdb
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\obj\Debug\net10.0\RateScope.Core.csproj.AssemblyReference.cache
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\obj\Debug\net10.0\RateScope.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\obj\Debug\net10.0\RateScope.Core.AssemblyInfoInputs.cache
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\obj\Debug\net10.0\RateScope.Core.AssemblyInfo.cs
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\obj\Debug\net10.0\RateScope.Core.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\obj\Debug\net10.0\RateScope.Core.dll
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\obj\Debug\net10.0\refint\RateScope.Core.dll
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\obj\Debug\net10.0\RateScope.Core.pdb
+C:\Users\user\Documents\GitHub\RateScope\RateScope.Core\obj\Debug\net10.0\ref\RateScope.Core.dll

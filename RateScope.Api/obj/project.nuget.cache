@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "SqZ06WdAz5M=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\Documents\\GitHub\\RateScope\\RateScope.Api\\RateScope.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
