@@ -1,0 +1,15 @@
+{
+  "Rules": [
+    {
+      "PathName": "WeatherForecast",
+      "Path": "/WeatherForecast",
+      "Limits": [
+        {
+          "Rate": "100",
+          "Window": "1m",
+          "Scope": "Ip"
+        }
+      ]
+    }
+  ]
+}
